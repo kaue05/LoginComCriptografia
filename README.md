@@ -14,6 +14,7 @@ A ideia é apresentar os conceitos básicos de segurança em aplicações web: *
 
 ## Estrutura de Pastas
 
+```bash
 login_criptografado_aula_08_09_2025/
 ├── certs/
 │ ├── key.pem
@@ -21,6 +22,7 @@ login_criptografado_aula_08_09_2025/
 ├── index.html
 ├── package.json
 ├── serverapache.js
+```
 
 ---
 
