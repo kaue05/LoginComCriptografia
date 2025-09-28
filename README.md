@@ -35,13 +35,13 @@ npm init -y
 npm install express cors bcrypt dotenv helmet express-rate-limit nodemon
 ```
 
--express → framework para criar o servidor.
--cors → middleware para liberar origens específicas.
--bcrypt → criptografia de senhas.
--dotenv → variáveis de ambiente.
--helmet → segurança de headers HTTP.
--express-rate-limit → limita requisições contra ataques de força bruta.
--nodemon → reinicia automaticamente o servidor durante o desenvolvimento.
+- express → framework para criar o servidor.
+- cors → middleware para liberar origens específicas.
+- bcrypt → criptografia de senhas.
+- dotenv → variáveis de ambiente.
+- helmet → segurança de headers HTTP.
+- express-rate-limit → limita requisições contra ataques de força bruta.
+- nodemon → reinicia automaticamente o servidor durante o desenvolvimento.
 
 ## Passo 2 – Gerar Certificados de Teste (autoassinados)
 No Linux Debian, dentro da pasta certs:
@@ -54,8 +54,8 @@ openssl req -x509 -newkey rsa:4096 -nodes -out cert.pem -keyout key.pem -days 36
 
 Esse comando gera:
 
--key.pem → chave privada.
--cert.pem → certificado público.
+- key.pem → chave privada.
+- cert.pem → certificado público.
 
 ## Passo 3 – Backend (serverapache.js)
 ```js
